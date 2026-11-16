@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-09T15:38:14.361Z",
+  "lastUpdated": "2026-11-16T15:13:13.235Z",
   "projects": [
     {
       "id": "windows-rescue",
@@ -26,7 +26,7 @@
         "gradient": "from-purple-500 to-pink-600",
         "hoverGradient": "hover:from-purple-600 hover:to-pink-700"
       },
-      "stars": 29
+      "stars": 30
     },
     {
       "id": "git-manager-windows",
@@ -134,7 +134,7 @@
         "gradient": "from-blue-500 to-indigo-600",
         "hoverGradient": "hover:from-blue-600 hover:to-indigo-700"
       },
-      "stars": 53
+      "stars": 54
     },
     {
       "id": "batch-spec",
