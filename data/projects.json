@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T18:47:47.103Z",
+  "lastUpdated": "2026-12-15T00:59:05.152Z",
   "projects": [
     {
       "id": "windows-rescue",
@@ -134,7 +134,7 @@
         "gradient": "from-blue-500 to-indigo-600",
         "hoverGradient": "hover:from-blue-600 hover:to-indigo-700"
       },
-      "stars": 54
+      "stars": 56
     },
     {
       "id": "batch-spec",
