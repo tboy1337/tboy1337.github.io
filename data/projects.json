@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T00:59:05.152Z",
+  "lastUpdated": "2026-12-21T14:36:30.105Z",
   "projects": [
     {
       "id": "windows-rescue",
@@ -80,7 +80,7 @@
         "gradient": "from-purple-500 to-pink-600",
         "hoverGradient": "hover:from-purple-600 hover:to-pink-700"
       },
-      "stars": 0
+      "stars": 1
     },
     {
       "id": "subtitletools",
