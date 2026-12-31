@@ -305,7 +305,7 @@
     {
       "id": "tgcrypto2",
       "title": "TgCrypto2",
-      "description": "Fork of tgcrypto with working wheels for Python 3.9-3.13 for Windows, Mac and Linux.",
+      "description": "Fork of tgcrypto with working wheels for Python 3.9-3.14 for Windows, Mac and Linux.",
       "tags": [
         {
           "label": "C",

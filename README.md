@@ -68,7 +68,7 @@ The portfolio showcases the following key projects:
 ### System & Utility Tools
 - **[WindowsRescue](https://github.com/tboy1337/WindowsRescue)**: Collection of batch scripts to repair, maintain, optimize and update Windows systems
 - **[Git Manager Windows](https://github.com/tboy1337/Git-Manager-Windows)**: Batch scripts to automate Git management on Windows systems
-- **[TgCrypto2](https://github.com/tboy1337/tgcrypto2)**: Enhanced TgCrypto fork with working wheels for Python 3.9-3.13
+- **[TgCrypto2](https://github.com/tboy1337/tgcrypto2)**: Enhanced TgCrypto fork with working wheels for Python 3.9-3.14
 
 ### Development Tools
 - **[Blinter](https://github.com/BatchLang/Blinter)**: Blinter is a linter for Windows batch files. It provides comprehensive static analysis to identify syntax errors, security vulnerabilities, performance issues and style problems
